@@ -9,6 +9,10 @@ updates:
       actions:
         patterns:
           - "*"
+    ignore:
+      # This action's tag is the Rust version. It changes by hand, together with
+      # rust-toolchain.toml.
+      - dependency-name: "dtolnay/rust-toolchain"
     commit-message:
       prefix: "ci(deps)"
 
