@@ -7,9 +7,9 @@ AltiCraft is open-source schematic capture and PCB layout written in pure Rust. 
 whether that's a one-line fix or owning a whole area. This page covers the few rules that aren't
 negotiable, how to send a change, and where help is needed.
 
-The application source has not been published in this repository yet (see the
-[roadmap](ROADMAP.md)). Until it is, contributions are to the documents, the rules and the
-repository setup, and the build section below is short.
+The application has not been published in this repository yet (see the [roadmap](ROADMAP.md)).
+Until it is, contributions are to the first crates, the documents, the rules and the repository
+setup.
 
 ## Get it running
 
@@ -24,8 +24,7 @@ cargo deny check            # needs cargo-deny: cargo install cargo-deny --locke
 bash scripts/check-skills.sh
 ```
 
-These are the checks CI runs. While the workspace has no crates, the `cargo` lines have nothing
-to check and CI skips them.
+These are the checks CI runs.
 
 ## Rules that aren't negotiable
 

@@ -38,9 +38,10 @@ file it does not yet understand, so opening and saving a design never damages it
 
 ## Status
 
-AltiCraft is in early development. This repository currently holds the project's rules, licences
-and contribution setup. The application source is published here as it becomes ready; until then
-there is nothing to download or build.
+AltiCraft is in early development. This repository holds the project's rules, licences and
+contribution setup, and the first crate: [`alticraft-core`](crates/alticraft-core), the units and
+plane geometry the rest is built on. The application itself is published here as it becomes
+ready; until then there is no program to download or run.
 
 What the first releases aim for is in [ROADMAP.md](ROADMAP.md).
 

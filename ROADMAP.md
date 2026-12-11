@@ -12,8 +12,9 @@ scripts and AI agents can run the same commands you use.
 
 ## Where it stands
 
-Early development. The application source has not been published in this repository yet.
-"Works today" lists start here when it is.
+Early development. The repository has the first crate, `alticraft-core` (lengths, points and
+rectangles). The application has not been published here yet; "works today" lists start when it
+is.
 
 ## The path to 1.0
 

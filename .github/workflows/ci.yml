@@ -1,5 +1,5 @@
 # The checks every pull request and every push to main gets (CONTRIBUTING.md, "Get it running").
-# The Rust steps run once the workspace has crates; until then the job passes with a notice.
+# The Rust steps are skipped with a notice if the workspace has no crates.
 name: CI
 
 on:

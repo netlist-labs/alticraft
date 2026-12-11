@@ -1,0 +1,14 @@
+[package]
+name = "alticraft-core"
+description = "Units and plane geometry for AltiCraft, open-source schematic capture and PCB layout: exact lengths in nanometres with millimetre, mil and inch conversion, points and rectangles."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+readme = "README.md"
+keywords = ["pcb", "eda", "electronics", "units", "geometry"]
+categories = ["science", "data-structures"]
+
+[lints]
+workspace = true

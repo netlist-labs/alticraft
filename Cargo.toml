@@ -2,14 +2,15 @@
 # path to `members`, one per line and sorted, and sets `[lints] workspace = true`.
 [workspace]
 resolver = "3"
-members = []
+members = [
+  "crates/alticraft-core",
+]
 
 [workspace.package]
-version = "0.0.0"
+version = "0.0.1"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 rust-version = "1.95"
-authors = ["AltiCraft contributors"]
 repository = "https://github.com/netlist-labs/alticraft"
 
 # AGENTS.md rule 9: never crash. Tests are exempt through clippy.toml.

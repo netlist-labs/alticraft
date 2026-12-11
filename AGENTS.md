@@ -80,11 +80,15 @@ Contributor skills are in `.agents/skills/` (`.claude/skills` is a symlink to it
 
 AltiCraft is a native schematic and PCB design application in Rust. Product name: AltiCraft; crates, binaries and ids stay lowercase (`alticraft-*`).
 
-The application source has not been published here yet. Until it is, the repository holds the rules, the licences and the contribution setup, and the workspace in `Cargo.toml` has no members. The first source PR adds the crate layout, the layer order and the per-crate commands to this section.
+The application has not been published here yet. The workspace in `Cargo.toml` has one crate so far:
+
+- `crates/alticraft-core`: lengths as whole nanometres (`Length`, `Unit`), points and rectangles. No dependencies. Other crates build on it and it depends on none of them.
+
+The PR that adds the next crate adds its line here, with what it may depend on.
 
 Layout: `crates/` (libraries), `apps/` (binaries), `docs/`, `assets/`, `scripts/`, `.agents/skills/`.
 
-Checks, once the workspace has members (CI runs the same; `.github/workflows/ci.yml`):
+Checks (CI runs the same; `.github/workflows/ci.yml`):
 
 ```sh
 cargo fmt --all --check
