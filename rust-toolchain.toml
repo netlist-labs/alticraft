@@ -1,0 +1,7 @@
+# One Rust for every build, local and CI: a newer clippy must not break CI unannounced. The
+# workflow installs the same version (dtolnay/rust-toolchain@1.99.1 in .github/workflows/ci.yml);
+# change them together. `rust-version` in Cargo.toml stays the oldest release the code builds on.
+[toolchain]
+channel = "1.99.1"
+components = ["rustfmt", "clippy"]
+profile = "minimal"

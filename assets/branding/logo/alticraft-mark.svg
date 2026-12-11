@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="AltiCraft">
+<title>AltiCraft</title>
+<defs><linearGradient id="mask" x1="0" y1="60" x2="0" y2="340" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#5eebae"/><stop offset="1" stop-color="#1fb27c"/></linearGradient><linearGradient id="copper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd08a"/><stop offset="1" stop-color="#d98a34"/></linearGradient></defs>
+<path fill="#167a68" d="M356 420 327.8 366 327.8 394 356 448ZM303.9 320 256 228.2 256 256.2 303.9 348Z"/>
+<path fill="#0f6254" d="M436 420 356 420 356 448 436 448ZM327.8 366 184.2 366 184.2 394 327.8 394ZM156 420 76 420 76 448 156 448Z"/>
+<path fill="#0a4a40" d="M184.2 366 156 420 156 448 184.2 394ZM256 228.2 208.1 320 208.1 348 256 256.2Z"/>
+<path fill="#07251c" fill-rule="evenodd" d="M222 140 290 140 436 420 356 420 327.8 366 184.2 366 156 420 76 420ZM256 228.2 208.1 320 303.9 320Z"/>
+<path fill="#f2b05e" d="M356 380 327.8 326 327.8 354 356 408ZM303.9 280 256 188.2 256 216.2 303.9 308Z"/>
+<path fill="#dc8f3c" d="M436 380 356 380 356 408 436 408ZM327.8 326 184.2 326 184.2 354 327.8 354ZM156 380 76 380 76 408 156 408Z"/>
+<path fill="#b56c22" d="M184.2 326 156 380 156 408 184.2 354ZM256 188.2 208.1 280 208.1 308 256 216.2Z"/>
+<path fill="#07251c" fill-rule="evenodd" d="M222 100 290 100 436 380 356 380 327.8 326 184.2 326 156 380 76 380ZM256 188.2 208.1 280 303.9 280Z"/>
+<path fill="#13966a" d="M356 340 327.8 286 327.8 314 356 368ZM303.9 240 256 148.2 256 176.2 303.9 268Z"/>
+<path fill="#0d7d57" d="M436 340 356 340 356 368 436 368ZM327.8 286 184.2 286 184.2 314 327.8 314ZM156 340 76 340 76 368 156 368Z"/>
+<path fill="#085f42" d="M184.2 286 156 340 156 368 184.2 314ZM256 148.2 208.1 240 208.1 268 256 176.2Z"/>
+<path fill="url(#mask)" fill-rule="evenodd" d="M222 60 290 60 436 340 356 340 327.8 286 184.2 286 156 340 76 340ZM256 148.2 208.1 240 303.9 240Z"/>
+<path fill="none" stroke="url(#copper)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M256 106L205.7 168L133.7 306"/>
+<circle cx="133.7" cy="306" r="13" fill="url(#copper)"/>
+<circle cx="133.7" cy="306" r="5" fill="#0a5a40"/>
+<path fill="none" stroke="url(#copper)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M256 106L306.3 168L378.3 306"/>
+<circle cx="378.3" cy="306" r="13" fill="url(#copper)"/>
+<circle cx="378.3" cy="306" r="5" fill="#0a5a40"/>
+<circle cx="256" cy="106" r="23" fill="url(#copper)"/>
+<circle cx="256" cy="106" r="9.5" fill="#0a5a40"/>
+</svg>

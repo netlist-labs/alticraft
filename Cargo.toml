@@ -1,0 +1,26 @@
+# The workspace root. Library crates live in crates/ and binaries in apps/. A new crate adds its
+# path to `members`, one per line and sorted, and sets `[lints] workspace = true`.
+[workspace]
+resolver = "3"
+members = []
+
+[workspace.package]
+version = "0.0.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+rust-version = "1.95"
+authors = ["AltiCraft contributors"]
+repository = "https://github.com/netlist-labs/alticraft"
+
+# AGENTS.md rule 9: never crash. Tests are exempt through clippy.toml.
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+todo = "deny"
+unimplemented = "deny"
+unreachable = "deny"
+dbg_macro = "deny"

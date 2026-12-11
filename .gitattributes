@@ -1,0 +1,22 @@
+# Text is stored and checked out with LF on every platform, so a Windows checkout matches CI.
+* text=auto eol=lf
+
+# Design files are compared byte for byte by the round-trip tests (AGENTS.md rule 8): git stores
+# and checks them out unchanged on every platform. Project files are text with CRLF line ends and
+# sometimes a byte order mark, so they are kept as they are too.
+*.SchDoc -text
+*.PcbDoc -text
+*.SchLib -text
+*.PcbLib -text
+*.IntLib -text
+*.PrjPcb -text
+*.schdoc -text
+*.pcbdoc -text
+*.schlib -text
+*.pcblib -text
+*.intlib -text
+*.prjpcb -text
+
+# Designs and libraries are data, not source: keep them out of GitHub's language statistics.
+*.SchDoc linguist-detectable=false
+*.PcbDoc linguist-detectable=false

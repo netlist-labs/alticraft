@@ -1,0 +1,77 @@
+# The checks every pull request and every push to main gets (CONTRIBUTING.md, "Get it running").
+# The Rust steps run once the workspace has crates; until then the job passes with a notice.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  merge_group:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  repository:
+    name: Repository checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Licence and policy files are present
+        run: |
+          missing=0
+          for f in LICENSE-MIT LICENSE-APACHE LICENSE-BRAND NOTICE ATTRIBUTION.md DISCLAIMER.md \
+                   SECURITY.md CONTRIBUTING.md AGENTS.md CLAUDE.md README.md docs/clean-room.md deny.toml; do
+            if [ ! -f "$f" ]; then
+              echo "::error::missing $f"
+              missing=1
+            fi
+          done
+          exit "$missing"
+      - name: Skills match the AGENTS.md router
+        run: bash scripts/check-skills.sh
+
+  rust:
+    name: Rust
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: dtolnay/rust-toolchain@1.99.1
+        with:
+          components: rustfmt, clippy
+      - name: Count the workspace's crates
+        id: workspace
+        run: |
+          crates=$(cargo metadata --no-deps --format-version 1 | jq '.packages | length')
+          echo "crates=$crates" >> "$GITHUB_OUTPUT"
+          if [ "$crates" -eq 0 ]; then
+            echo "::notice::The workspace has no crates yet, so the Rust checks are skipped."
+          fi
+      - uses: Swatinem/rust-cache@6323deb102c322ba6fcbdcafc7e3dddab59af2b6 # v2.9.2
+        if: steps.workspace.outputs.crates != '0'
+      - name: Format
+        if: steps.workspace.outputs.crates != '0'
+        run: cargo fmt --all --check
+      - name: Clippy
+        if: steps.workspace.outputs.crates != '0'
+        run: cargo clippy --workspace --all-targets --locked -- -D warnings
+      - name: Tests
+        if: steps.workspace.outputs.crates != '0'
+        run: cargo test --workspace --locked
+      - uses: taiki-e/install-action@1168f6810a3cb30a3514bf5756a3b7f0422c6df8 # v2.87.28
+        if: steps.workspace.outputs.crates != '0'
+        with:
+          tool: cargo-deny
+      - name: Licences, advisories and sources
+        if: steps.workspace.outputs.crates != '0'
+        run: cargo deny --locked check

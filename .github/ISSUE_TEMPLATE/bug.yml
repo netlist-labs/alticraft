@@ -1,0 +1,47 @@
+name: Bug report
+description: Something in AltiCraft does the wrong thing
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this! Please try to reproduce the problem on the latest release or a build from current `main`, and say which build you used.
+        A security problem does not belong here: report it privately, as SECURITY.md describes.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What you clicked or typed, in order.
+      placeholder: |
+        1. Open a two-layer board
+        2. Start a track on the top layer from pad R1-1
+        3. Press the layer change key
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: A file that shows the problem
+      description: |
+        If the design can be public, drag a zipped copy here, cut down to the part that fails.
+        Never attach a private design or a library you do not own. If the file can't be public, describe it: the kind of file, what made it, and its size.
+  - type: input
+    id: version
+    attributes:
+      label: AltiCraft version and OS
+      placeholder: 0.1.0, Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or recording
+      description: |
+        For anything you can see in the app, a screenshot or short recording of a small example helps the most. Please leave out private designs and personal details.

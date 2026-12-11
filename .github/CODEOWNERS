@@ -1,0 +1,13 @@
+# Code owners: a pull request that changes these paths needs an approving review from an owner
+# listed here when the branch ruleset requires review from Code Owners. Later lines take
+# precedence over earlier ones.
+
+# Licences, the rules and the automation: a change here changes what everyone may do.
+/LICENSE-*            @netlist-labs/devteam
+/NOTICE               @netlist-labs/devteam
+/DISCLAIMER.md        @netlist-labs/devteam
+/AGENTS.md            @netlist-labs/devteam
+/docs/clean-room.md   @netlist-labs/devteam
+/deny.toml            @netlist-labs/devteam
+/.github/             @netlist-labs/devteam
+/assets/branding/     @netlist-labs/devteam

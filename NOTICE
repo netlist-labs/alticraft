@@ -1,0 +1,47 @@
+AltiCraft
+Copyright (c) 2026 AltiCraft contributors.
+Licensed under the MIT License or the Apache License, Version 2.0, at your option
+(LICENSE-MIT, LICENSE-APACHE).
+
+Branding and artwork
+
+AltiCraft's branding is not under MIT OR Apache-2.0: the AltiCraft name, logo, app icon and brand
+kit (assets/branding) are under the AltiCraft Brand Licence (LICENSE-BRAND). They may be used,
+changed and contributed to as part of AltiCraft; using them in anything else needs the
+maintainers' written permission. All code is under MIT OR Apache-2.0.
+
+Third-party material
+
+The project's rules, contribution documents and contributor skills are adapted from sibling
+open-source projects. ATTRIBUTION.md lists the files.
+
+SolidCraft (https://github.com/tangency-labs/solidcraft), MIT OR Apache-2.0,
+Copyright (c) 2026 SolidCraft contributors: the layout and wording of AGENTS.md, CONTRIBUTING.md,
+SECURITY.md, DISCLAIMER.md, LICENSE-BRAND, the issue and pull request templates and the skills in
+.agents/skills.
+
+PhotoCraft (https://github.com/storytold/photocraft), MIT OR Apache-2.0,
+Copyright (c) 2026 ArtCraft Team and the PhotoCraft contributors: rules in AGENTS.md and
+sections of SECURITY.md.
+
+tstack (https://github.com/t3dotgg/tstack) by Theo Browne, MIT licence: the pull request skills
+alticraft-file-pr, alticraft-babysit-pr, alticraft-full-stop, alticraft-takeover and
+alticraft-modernize, taken through SolidCraft's adaptation. The licence text is
+.agents/skills/LICENSE-tstack.
+
+Independence and trademarks
+
+AltiCraft is an independent project. It is not affiliated with, sponsored by or endorsed by
+Altium or any other vendor of electronics design software, and it is not part of the Craft apps
+published by storytold or by Tangency Labs. Altium and Altium Designer are trademarks or
+registered trademarks of Altium and its affiliated companies. All other product names are
+trademarks of their owners. Product names appear only to describe compatibility, such as the
+file formats AltiCraft reads and writes.
+
+Export control and sanctions
+
+AltiCraft is published as open-source software. You are responsible for complying with the export
+control, import and sanctions laws that apply to you. The maintainers do not provide official
+builds, support or paid services to any person, organisation or region subject to sanctions that
+apply to the maintainers. This notice adds no condition to the MIT or Apache-2.0 licence and does
+not restrict any right it grants.
